@@ -76,3 +76,9 @@ No human playtest outcomes, sales, organization adoption, or release permissions
 [Genesis 001 — offline deck and print press](../../experiments/johnnycarp-001/index.html) · edition 1.0.0. Nine source-labeled knowledge cards with original symbolic diagrams, exercises, limitations, related-card identifiers, JSON export and US Letter duplex print layout. Open the standalone HTML locally; no build or login required. Distinct from the PostEmahh'n Living Deck and other tabletop game engines. Default to circulation: the source is published, with browser and physical print alignment still to be field-tested. No new workflow, live QR resolver, automated publishing pipeline or external system admission.
 
 Every card is a gift, a seed, a doorway. Plant anywhere. Grow differently. Pass it on.
+
+### Research meals
+
+- [SELF PORTRAIT 001 — How we learn](../../experiments/johnnycarp-self-portrait-001/index.html): nine cards distilled from retrieved Collective research passages, each with an evidence label, source section, verbatim or explicitly condensed source extract, experiment, limitation, and related-card IDs. The embedded registry and research receipt are the portable editorial record. No implementation verification or human playtest is asserted.
+
+**Editorial recipe:** retrieve the source-owned research or clearly identified research witness; isolate one distinction; preserve its evidence status and source road; compress it into a visual relationship, plain-language principle, reproducible exercise and failure condition; validate IDs and relations; publish a standalone offline deck with print layout and embedded registry. If source access fails or the underlying claim remains unresolved, preserve that distinction rather than inventing a result. Review semantic fidelity and print behavior separately from file integrity. No automatic research ingestion service is claimed.
