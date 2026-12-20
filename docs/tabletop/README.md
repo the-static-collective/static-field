@@ -70,3 +70,9 @@ These are editorial imprints, not existing corporate or licensing entities. Stat
 5. **SF-T06** — Wormhole Wars (four core cards and a three-lane mat).
 
 No human playtest outcomes, sales, organization adoption, or release permissions are asserted by filing this index.
+
+## JOHNNYCARP — Seeds of Civilization
+
+[Genesis 001 — offline deck and print press](../../experiments/johnnycarp-001/index.html) · edition 1.0.0. Nine source-labeled knowledge cards with original symbolic diagrams, exercises, limitations, related-card identifiers, JSON export and US Letter duplex print layout. Open the standalone HTML locally; no build or login required. Distinct from the PostEmahh'n Living Deck and other tabletop game engines. Default to circulation: the source is published, with browser and physical print alignment still to be field-tested. No new workflow, live QR resolver, automated publishing pipeline or external system admission.
+
+Every card is a gift, a seed, a doorway. Plant anywhere. Grow differently. Pass it on.
